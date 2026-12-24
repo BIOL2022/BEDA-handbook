@@ -30,7 +30,7 @@ jobs:
           version: "1.9.37"
 
       - name: Test site helpers
-        run: node --test scripts/tests/*.test.js
+        run: node --test scripts/tests/*.test.js scripts/tests/*.test.mjs
 
       - name: Check generated semester settings
         run: node scripts/sync-semester-settings.mjs --check

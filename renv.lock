@@ -11,6 +11,7 @@
   "Packages": {
     "DBI": {
       "Package": "DBI",
+      "Imports": [],
       "Version": "1.3.0",
       "Source": "Repository",
       "Title": "R Database Interface",
@@ -63,6 +64,7 @@
     },
     "R6": {
       "Package": "R6",
+      "Imports": [],
       "Version": "2.6.1",
       "Source": "Repository",
       "Title": "Encapsulated Classes with Reference Semantics",
@@ -89,6 +91,7 @@
     },
     "RColorBrewer": {
       "Package": "RColorBrewer",
+      "Imports": [],
       "Version": "1.1-3",
       "Source": "Repository",
       "Date": "2022-04-03",
@@ -238,6 +241,7 @@
     },
     "backports": {
       "Package": "backports",
+      "Imports": [],
       "Version": "1.5.1",
       "Source": "Repository",
       "Type": "Package",
@@ -260,6 +264,7 @@
     },
     "base64enc": {
       "Package": "base64enc",
+      "Imports": [],
       "Version": "0.1-6",
       "Source": "Repository",
       "Title": "Tools for 'base64' Encoding",
@@ -281,6 +286,7 @@
     },
     "bigD": {
       "Package": "bigD",
+      "Imports": [],
       "Version": "0.3.1",
       "Source": "Repository",
       "Type": "Package",
@@ -308,6 +314,7 @@
     },
     "bit": {
       "Package": "bit",
+      "Imports": [],
       "Version": "4.6.0",
       "Source": "Repository",
       "Title": "Classes and Methods for Fast Memory-Efficient Boolean Selections",
@@ -787,6 +794,7 @@
     },
     "commonmark": {
       "Package": "commonmark",
+      "Imports": [],
       "Version": "2.0.0",
       "Source": "Repository",
       "Type": "Package",
@@ -848,6 +856,7 @@
     },
     "cpp11": {
       "Package": "cpp11",
+      "Imports": [],
       "Version": "0.5.5",
       "Source": "Repository",
       "Title": "A C++11 Interface for R's C Interface",
@@ -1190,6 +1199,7 @@
     },
     "evaluate": {
       "Package": "evaluate",
+      "Imports": [],
       "Version": "1.0.5",
       "Source": "Repository",
       "Type": "Package",
@@ -1226,6 +1236,7 @@
     },
     "farver": {
       "Package": "farver",
+      "Imports": [],
       "Version": "2.1.2",
       "Source": "Repository",
       "Type": "Package",
@@ -1249,6 +1260,7 @@
     },
     "fastmap": {
       "Package": "fastmap",
+      "Imports": [],
       "Version": "1.2.0",
       "Source": "Repository",
       "Title": "Fast Data Structures",
@@ -2113,6 +2125,7 @@
     },
     "jsonlite": {
       "Package": "jsonlite",
+      "Imports": [],
       "Version": "2.0.0",
       "Source": "Repository",
       "Title": "A Simple and Robust JSON Parser and Generator for R",
@@ -2411,6 +2424,7 @@
     },
     "magrittr": {
       "Package": "magrittr",
+      "Imports": [],
       "Version": "2.0.5",
       "Source": "Repository",
       "Type": "Package",
@@ -2597,6 +2611,7 @@
     },
     "otel": {
       "Package": "otel",
+      "Imports": [],
       "Version": "0.2.0",
       "Source": "Repository",
       "Title": "OpenTelemetry R API",
@@ -2633,6 +2648,7 @@
     },
     "palmerpenguins": {
       "Package": "palmerpenguins",
+      "Imports": [],
       "Version": "0.1.1",
       "Source": "Repository",
       "Title": "Palmer Archipelago (Antarctica) Penguin Data",
@@ -2789,6 +2805,7 @@
     },
     "prettyunits": {
       "Package": "prettyunits",
+      "Imports": [],
       "Version": "1.2.0",
       "Source": "Repository",
       "Title": "Pretty, Human Readable Formatting of Quantities",
@@ -3077,6 +3094,7 @@
     },
     "rappdirs": {
       "Package": "rappdirs",
+      "Imports": [],
       "Version": "0.3.4",
       "Source": "Repository",
       "Type": "Package",
@@ -3283,6 +3301,7 @@
     },
     "rematch": {
       "Package": "rematch",
+      "Imports": [],
       "Version": "2.0.0",
       "Source": "Repository",
       "Title": "Match Regular Expressions with a Nicer 'API'",
@@ -3543,6 +3562,7 @@
     },
     "rstudioapi": {
       "Package": "rstudioapi",
+      "Imports": [],
       "Version": "0.19.0",
       "Source": "Repository",
       "Title": "Safely Access the RStudio API",
@@ -3806,6 +3826,7 @@
     },
     "sys": {
       "Package": "sys",
+      "Imports": [],
       "Version": "3.4.3",
       "Source": "Repository",
       "Type": "Package",
@@ -4145,6 +4166,7 @@
     },
     "timechange": {
       "Package": "timechange",
+      "Imports": [],
       "Version": "0.4.0",
       "Source": "Repository",
       "Title": "Efficient Manipulation of Date-Times",
@@ -4198,6 +4220,7 @@
     },
     "tzdb": {
       "Package": "tzdb",
+      "Imports": [],
       "Version": "0.5.0",
       "Source": "Repository",
       "Title": "Time Zone Database Information",
@@ -4228,6 +4251,7 @@
     },
     "utf8": {
       "Package": "utf8",
+      "Imports": [],
       "Version": "1.2.6",
       "Source": "Repository",
       "Title": "Unicode Text Processing",
@@ -4259,6 +4283,7 @@
     },
     "uuid": {
       "Package": "uuid",
+      "Imports": [],
       "Version": "1.2-2",
       "Source": "Repository",
       "Title": "Tools for Generating and Handling of UUIDs",
@@ -4327,6 +4352,7 @@
     },
     "viridisLite": {
       "Package": "viridisLite",
+      "Imports": [],
       "Version": "0.4.3",
       "Source": "Repository",
       "Type": "Package",
@@ -4553,6 +4579,7 @@
     },
     "yaml": {
       "Package": "yaml",
+      "Imports": [],
       "Version": "2.3.12",
       "Source": "Repository",
       "Type": "Package",

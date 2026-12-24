@@ -19,7 +19,7 @@ meaningful changes are recorded on the Updates page.
 
 ## Rendering the handbook
 
-Most students should use the published PDF. Students who want to build a local
+Most students should use the online handbook. Students who want to build a local
 copy can install Quarto 1.9 or later and R. The
 [rendering instructions in the source repository](https://github.com/BIOL2022/BEDA-handbook#rendering-the-handbook)
 explain the remaining steps.
