@@ -72,24 +72,6 @@ Working tags use `vYYYY.x`; the final archival tag uses `vYYYY`. When the final
 tag is created, update `edition-citation-url` to the tagged repository URL,
 then render both outputs.
 
-## Publishing the offline copy
-
-Each final `vYYYY` release includes `BEDA-YYYY-offline.zip`, a copy of the
-website that students can unzip and open from `index.html` without a server.
-
-1. Download the `rendered-site` artifact from the Quarto Publish run for the
-   commit being released, or render the site locally.
-2. Run `node scripts/package-offline.mjs --site <rendered-site> --lectures-ref
-   <commit>`, using the matching commit of the lectures repository. This needs
-   an internet connection, `zip`, and `pdftoppm` from Poppler.
-3. Unzip the result, disconnect from the internet, and open `index.html` in a
-   browser. Check search, equations, display modes and a lecture page.
-4. Tag the commit and attach the zip to the GitHub release.
-
-The script bundles the search index, MathJax and lecture slide PDFs. It stops if
-a page would still load anything from the internet. Links to Canvas, Ed and
-external cheatsheets remain online.
-
 ## Media
 
 Keep image and video paths, dimensions, and embedded-player markup stable when
